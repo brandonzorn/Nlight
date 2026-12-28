@@ -1,4 +1,4 @@
-from sqlalchemy import ForeignKey, UnicodeText
+from sqlalchemy import ForeignKey, Integer, UnicodeText
 from sqlalchemy.orm import Mapped, mapped_column
 
 from database.entities.base import TranslatedContentModelBase
@@ -7,8 +7,8 @@ from database.entities.base import TranslatedContentModelBase
 class EpisodeEntity(TranslatedContentModelBase):
     __tablename__ = "episodes"
 
-    season_number: Mapped[int] = mapped_column(UnicodeText)
-    episode_number: Mapped[int] = mapped_column(UnicodeText)
+    season_number: Mapped[int] = mapped_column(Integer)
+    episode_number: Mapped[int] = mapped_column(Integer)
 
     url: Mapped[str | None] = mapped_column(UnicodeText)
 
