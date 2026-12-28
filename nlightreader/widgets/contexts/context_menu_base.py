@@ -20,8 +20,7 @@ class AbstractContextMenu[TMode: IntEnum](RoundMenu):
             )
             raise ValueError(msg)
 
-        current_actions = self._actions_map[mode]
-        self.addActions(current_actions)
+        self.addActions(self._actions_map[mode])
 
 
 __all__ = ["AbstractContextMenu"]
