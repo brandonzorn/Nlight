@@ -69,27 +69,18 @@ class FiltersController:
         self._genres_container.set_genres(items)
 
     def set_orders_container(self, container: QLayout) -> None:
-        if not isinstance(container, QLayout):
-            msg = "Container must be a QLayout"
-            raise TypeError(msg)
         if self._orders_container:
             msg = "Orders container is already set"
             raise ValueError(msg)
         self._orders_container = container
 
     def set_kinds_container(self, container: QLayout) -> None:
-        if not isinstance(container, QLayout):
-            msg = "Container must be a QLayout"
-            raise TypeError(msg)
         if self._kinds_container:
             msg = "Kinds container is already set"
             raise ValueError(msg)
         self._kinds_container = container
 
     def set_genres_container(self, container: GenresDialog) -> None:
-        if not isinstance(container, GenresDialog):
-            msg = "Container must be a GenresDialog"
-            raise TypeError(msg)
         if self._genres_container:
             msg = "Genres container is already set"
             raise ValueError(msg)
