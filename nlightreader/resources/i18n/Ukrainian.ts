@@ -342,6 +342,12 @@
     <message id="label.Catalogs">
       <translation>Каталоги</translation>
     </message>
+    <message id="label.Chapter">
+      <translation></translation>
+    </message>
+    <message id="label.Episode">
+      <translation></translation>
+    </message>
   </context>
   <context>
     <message id="status.Ongoing">
